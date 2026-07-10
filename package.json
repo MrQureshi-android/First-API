@@ -1,0 +1,10 @@
+{
+  "name": "be-01-minimal-backend",
+  "version": "1.0.0",
+  "description": "Smallest backend with two JSON endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
